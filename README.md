@@ -73,6 +73,14 @@ struct Karan {
       <br/>🔗 <a href="https://ui-ux-evaluator.vercel.app">ui-ux-evaluator.vercel.app</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/bhargavvishal233-lang/Site">🏢 Site</a></b>
+      <br/>Spectrum Agency website — services &amp; work
+      <br/><sub>Next.js · Tailwind · Prisma</sub>
+      <br/>🔗 <a href="https://sspectrummagency.vercel.app">sspectrummagency.vercel.app</a>
+    </td>
+  </tr>
 </table>
 
 ## 🧪 Fun experiments
