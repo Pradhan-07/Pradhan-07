@@ -37,22 +37,67 @@ struct Karan {
 
 ## 📌 Featured projects
 
-| Project | What it is |
-|---|---|
-| [PORTFOLIO](https://github.com/Pradhan-07/PORTFOLIO) | My personal portfolio — React, TypeScript & Vite. Live: [pradhan.runs-on.dev](https://pradhan.runs-on.dev/) |
-| [indstate](https://github.com/Pradhan-07/indstate) | Property marketplace — React, Supabase & Leaflet maps, live listings and filters |
-| [study_detection](https://github.com/Pradhan-07/study_detection) | Computer-vision study monitor — OpenCV face-mesh + YOLO detects sleep, face-covering & phone use |
-| [DSA_CPP](https://github.com/Pradhan-07/DSA_CPP) | Topic-wise C++ DSA library — arrays, sorting, recursion, OOP, linked lists (69+ programs) |
-| [Resolutions_Tracker](https://github.com/Pradhan-07/Resolutions_Tracker) | Gamified goal tracker — Flask + SQLite, daily check-ins, streaks, XP & levels |
-| [leetcode_question_answer](https://github.com/Pradhan-07/leetcode_question_answer) | My LeetCode solutions in C++, organised by problem & topic |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Pradhan-07/PORTFOLIO">🌐 PORTFOLIO</a></b>
+      <br/>My personal portfolio site
+      <br/><sub>React · TypeScript · Vite</sub>
+      <br/>🔗 <a href="https://pradhan.runs-on.dev">pradhan.runs-on.dev</a>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Pradhan-07/indstate">🏠 indstate</a></b>
+      <br/>Property marketplace with live listings
+      <br/><sub>React · Supabase · Leaflet</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Pradhan-07/study_detection">👁️ study_detection</a></b>
+      <br/>CV study monitor — detects sleep &amp; phone use
+      <br/><sub>OpenCV · YOLO · MediaPipe</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Pradhan-07/DSA_CPP">🧠 DSA_CPP</a></b>
+      <br/>Topic-wise C++ DSA library — 69+ programs
+      <br/><sub>C++</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Pradhan-07/Resolutions_Tracker">🎯 Resolutions_Tracker</a></b>
+      <br/>Gamified goal tracker — streaks, XP &amp; levels
+      <br/><sub>Flask · SQLite</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Pradhan-07/leetcode_question_answer">💻 leetcode_question_answer</a></b>
+      <br/>My LeetCode solutions in C++
+      <br/><sub>C++</sub>
+    </td>
+  </tr>
+</table>
 
 ## 🧪 Fun experiments
 
-| Project | What it is |
-|---|---|
-| [magic_hand](https://github.com/Pradhan-07/magic_hand) | Gesture-controlled air canvas — draw in mid-air with your webcam, sketches become 3D shapes (MediaPipe) |
-| [flowerglow](https://github.com/Pradhan-07/flowerglow) | A glowing tulip you control with hand gestures — pinch to bloom & grow, sway for wind (MediaPipe Hands + Canvas) |
-| [meme_gesture](https://github.com/Pradhan-07/meme_gesture) | Live meme overlays triggered by your face & hand gestures — OpenCV + MediaPipe Face Mesh |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b><a href="https://github.com/Pradhan-07/magic_hand">✋ magic_hand</a></b>
+      <br/>Draw in mid-air with hand gestures
+      <br/><sub>MediaPipe</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b><a href="https://github.com/Pradhan-07/flowerglow">🌷 flowerglow</a></b>
+      <br/>A glowing tulip you control by pinching
+      <br/><sub>MediaPipe Hands · Canvas</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b><a href="https://github.com/Pradhan-07/meme_gesture">😂 meme_gesture</a></b>
+      <br/>Live meme overlays from your face &amp; hands
+      <br/><sub>OpenCV · MediaPipe</sub>
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary><b>📖 My journey so far — click to open</b></summary>
