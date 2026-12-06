@@ -45,35 +45,29 @@ struct Karan {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/Pradhan-07/PORTFOLIO">🌐 PORTFOLIO</a></b>
-      <br/>My personal portfolio site
-      <br/><sub>React · TypeScript · Vite</sub>
-      <br/>🔗 <a href="https://pradhan.runs-on.dev">pradhan.runs-on.dev</a>
-    </td>
-    <td width="50%" valign="top">
       <b><a href="https://github.com/Pradhan-07/indstate">🏠 indstate</a></b>
       <br/>Property marketplace with live listings
       <br/><sub>React · Supabase · Leaflet</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/Pradhan-07/study_detection">👁️ study_detection</a></b>
       <br/>CV study monitor — detects sleep &amp; phone use
       <br/><sub>OpenCV · YOLO · MediaPipe</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/Pradhan-07/DSA_CPP">🧠 DSA_CPP</a></b>
       <br/>Topic-wise C++ DSA library — 69+ programs
       <br/><sub>C++</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/Pradhan-07/Resolutions_Tracker">🎯 Resolutions_Tracker</a></b>
       <br/>Gamified goal tracker — streaks, XP &amp; levels
       <br/><sub>Flask · SQLite</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/Pradhan-07/leetcode_question_answer">💻 leetcode_question_answer</a></b>
       <br/>My LeetCode solutions in C++
