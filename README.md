@@ -80,6 +80,12 @@ struct Karan {
       <br/><sub>Next.js · Tailwind · Prisma</sub>
       <br/>🔗 <a href="https://sspectrummagency.vercel.app">sspectrummagency.vercel.app</a>
     </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/bhargavvishal233-lang/movie_app">🎬 movie_app</a></b>
+      <br/>Movie recommender — TMDB-based picks
+      <br/><sub>React · Vite · Three.js</sub>
+      <br/>🔗 <a href="https://movie-app-two-tau-13.vercel.app">movie-app-two-tau-13.vercel.app</a>
+    </td>
   </tr>
 </table>
 
