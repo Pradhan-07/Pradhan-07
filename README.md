@@ -43,18 +43,6 @@ struct Karan {
       <br/><sub>React · Supabase · Leaflet</sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/Pradhan-07/study_detection">👁️ study_detection</a></b>
-      <br/>CV study monitor — detects sleep &amp; phone use
-      <br/><sub>OpenCV · YOLO · MediaPipe</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/Pradhan-07/DSA_CPP">🧠 DSA_CPP</a></b>
-      <br/>Topic-wise C++ DSA library — 69+ programs
-      <br/><sub>C++</sub>
-    </td>
-    <td width="50%" valign="top">
       <b><a href="https://github.com/Pradhan-07/Resolutions_Tracker">🎯 Resolutions_Tracker</a></b>
       <br/>Gamified goal tracker — streaks, XP &amp; levels
       <br/><sub>Flask · SQLite</sub>
@@ -62,24 +50,19 @@ struct Karan {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/Pradhan-07/leetcode_question_answer">💻 leetcode_question_answer</a></b>
-      <br/>My LeetCode solutions in C++
-      <br/><sub>C++</sub>
-    </td>
-    <td width="50%" valign="top">
       <b><a href="https://github.com/Pradhan-07/UI-UX-Evaluator">🔍 UI-UX-Evaluator</a></b>
       <br/>AI prototype reviewer — spots UX friction &amp; fixes
       <br/><sub>Next.js · Gemini · Tailwind</sub>
       <br/>🔗 <a href="https://ui-ux-evaluator.vercel.app">ui-ux-evaluator.vercel.app</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/bhargavvishal233-lang/Site">🏢 Site</a></b>
       <br/>Spectrum Agency website — services &amp; work
       <br/><sub>Next.js · Tailwind · Prisma</sub>
       <br/>🔗 <a href="https://sspectrummagency.vercel.app">sspectrummagency.vercel.app</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/bhargavvishal233-lang/movie_app">🎬 movie_app</a></b>
       <br/>Movie recommender — TMDB-based picks
