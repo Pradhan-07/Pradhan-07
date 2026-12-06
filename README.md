@@ -66,6 +66,12 @@ struct Karan {
       <br/>My LeetCode solutions in C++
       <br/><sub>C++</sub>
     </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Pradhan-07/UI-UX-Evaluator">🔍 UI-UX-Evaluator</a></b>
+      <br/>AI prototype reviewer — spots UX friction &amp; fixes
+      <br/><sub>Next.js · Gemini · Tailwind</sub>
+      <br/>🔗 <a href="https://ui-ux-evaluator.vercel.app">ui-ux-evaluator.vercel.app</a>
+    </td>
   </tr>
 </table>
 
