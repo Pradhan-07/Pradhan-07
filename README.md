@@ -6,8 +6,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&width=560&height=45&center=true&vCenter=true&lines=B.Tech%20CSE%20%40%20VIT-AP;DSA%20in%20C%2B%2B%20%E2%80%A2%20Web%20Developer;Open%20to%20internships%20%26%20collaborations)](https://github.com/Pradhan-07)
 
-[![GitHub followers](https://img.shields.io/github/followers/Pradhan-07?label=Follow&style=social)](https://github.com/Pradhan-07?tab=followers)
-
 </div>
 
 ## 👨‍💻 About me
