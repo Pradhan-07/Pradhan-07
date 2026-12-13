@@ -20,7 +20,7 @@ struct Karan {
 };
 ```
 
-- 🌱 **Currently learning:** Trees, Graphs & Dynamic Programming (DSA deep-dive in C++)
+- 🌱 **Currently learning:** Linked Lists (DSA deep-dive in C++)
 - 🏆 **Certified:** Hedera Certified Foundation (HCF) · Hedera Certified Developer Associate (HCDA) — Hashgraph Association, 2026
 - 💬 **Ask me about:** C++, data structures, React front-ends, MediaPipe/OpenCV experiments
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/karan-pradhan-510062396) · [Portfolio](https://pradhan.runs-on.dev/)
