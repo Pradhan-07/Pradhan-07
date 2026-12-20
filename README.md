@@ -69,6 +69,12 @@ struct Karan {
       <br/><sub>React · Vite · Three.js</sub>
       <br/>🔗 <a href="https://movie-app-two-tau-13.vercel.app">movie-app-two-tau-13.vercel.app</a>
     </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Pradhan-07/YUKTI">🎓 YUKTI</a></b>
+      <br/>UPSC batches &amp; 1-on-1 mentorship marketplace
+      <br/><sub>React · TypeScript · Supabase</sub>
+      <br/>🔗 <a href="https://yukti-ias.vercel.app">yukti-ias.vercel.app</a>
+    </td>
   </tr>
 </table>
 
