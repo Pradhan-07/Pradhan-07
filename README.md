@@ -24,7 +24,7 @@ struct Karan {
 - 🏆 **Certified:** Hedera Certified Foundation (HCF) · Hedera Certified Developer Associate (HCDA) — Hashgraph Association, 2026
 - 💬 **Ask me about:** C++, data structures, React front-ends, MediaPipe/OpenCV experiments
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/karan-pradhan-510062396) · [Portfolio](https://pradhan.runs-on.dev/)
-- 🗓️ **Last updated:** 22 Dec 2026
+- 🗓️ **Last updated:** 23 Dec 2026
 
 ## 🛠️ Tech I use
 
@@ -39,42 +39,42 @@ struct Karan {
 <table>
   <tr>
     <td width="50%" valign="top">
+      <b><a href="https://github.com/Pradhan-07/YUKTI">🎓 YUKTI</a></b>
+      <br/>UPSC batches &amp; 1-on-1 mentorship marketplace
+      <br/><sub>React · TypeScript · Supabase</sub>
+      <br/>🔗 <a href="https://yukti-ias.vercel.app">yukti-ias.vercel.app</a>
+    </td>
+    <td width="50%" valign="top">
       <b><a href="https://github.com/Pradhan-07/indstate">🏠 indstate</a></b>
       <br/>Property marketplace with live listings
       <br/><sub>React · Supabase · Leaflet</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/Pradhan-07/Resolutions_Tracker">🎯 Resolutions_Tracker</a></b>
       <br/>Gamified goal tracker — streaks, XP &amp; levels
       <br/><sub>Flask · SQLite</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/Pradhan-07/UI-UX-Evaluator">🔍 UI-UX-Evaluator</a></b>
       <br/>AI prototype reviewer — spots UX friction &amp; fixes
       <br/><sub>Next.js · Gemini · Tailwind</sub>
       <br/>🔗 <a href="https://ui-ux-evaluator.vercel.app">ui-ux-evaluator.vercel.app</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/bhargavvishal233-lang/Site">🏢 Site</a></b>
       <br/>Spectrum Agency website — services &amp; work
       <br/><sub>Next.js · Tailwind · Prisma</sub>
       <br/>🔗 <a href="https://sspectrummagency.vercel.app">sspectrummagency.vercel.app</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/bhargavvishal233-lang/movie_app">🎬 movie_app</a></b>
       <br/>Movie recommender — TMDB-based picks
       <br/><sub>React · Vite · Three.js</sub>
       <br/>🔗 <a href="https://movie-app-two-tau-13.vercel.app">movie-app-two-tau-13.vercel.app</a>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/Pradhan-07/YUKTI">🎓 YUKTI</a></b>
-      <br/>UPSC batches &amp; 1-on-1 mentorship marketplace
-      <br/><sub>React · TypeScript · Supabase</sub>
-      <br/>🔗 <a href="https://yukti-ias.vercel.app">yukti-ias.vercel.app</a>
     </td>
   </tr>
 </table>
