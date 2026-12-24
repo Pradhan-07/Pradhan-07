@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&width=560&height=45&center=true&vCenter=true&lines=B.Tech%20CSE%20%40%20VIT-AP;DSA%20in%20C%2B%2B%20%E2%80%A2%20Web%20Developer;Open%20to%20internships%20%26%20collaborations)](https://github.com/Pradhan-07)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&width=560&height=45&center=true&vCenter=true&lines=B.Tech%20CSE%20%40%20VIT-AP;Building%20YUKTI%20app%20%E2%80%A2%20React%20%2B%20TypeScript;DSA%20in%20C%2B%2B%20%E2%80%A2%20Web%20Developer;Open%20to%20internships%20%26%20collaborations)](https://github.com/Pradhan-07)
 
 </div>
 
@@ -24,7 +24,7 @@ struct Karan {
 - 🏆 **Certified:** Hedera Certified Foundation (HCF) · Hedera Certified Developer Associate (HCDA) — Hashgraph Association, 2026
 - 💬 **Ask me about:** C++, data structures, React front-ends, MediaPipe/OpenCV experiments
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/karan-pradhan-510062396) · [Portfolio](https://pradhan.runs-on.dev/)
-- 🗓️ **Last updated:** 23 Dec 2026
+- 🗓️ **Last updated:** 24 Dec 2026
 
 ## 🛠️ Tech I use
 
