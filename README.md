@@ -24,7 +24,7 @@ struct Karan {
 - 🏆 **Certified:** Hedera Certified Foundation (HCF) · Hedera Certified Developer Associate (HCDA) — Hashgraph Association, 2026
 - 💬 **Ask me about:** C++, data structures, React front-ends, MediaPipe/OpenCV experiments
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/karan-pradhan-510062396) · [Portfolio](https://pradhan.runs-on.dev/)
-- 🗓️ **Last updated:** 24 Dec 2026
+- 🗓️ **Last updated:** 25 Dec 2026
 
 ## 🛠️ Tech I use
 
@@ -39,15 +39,15 @@ struct Karan {
 <table>
   <tr>
     <td width="50%" valign="top">
+      <b><a href="https://github.com/Pradhan-07/indstate">🏠 indstate</a></b>
+      <br/>Property marketplace with live listings
+      <br/><sub>React · Supabase · Leaflet</sub>
+    </td>
+    <td width="50%" valign="top">
       <b><a href="https://github.com/Pradhan-07/YUKTI">🎓 YUKTI</a></b>
       <br/>UPSC batches &amp; 1-on-1 mentorship marketplace
       <br/><sub>React · TypeScript · Supabase</sub>
       <br/>🔗 <a href="https://yukti-ias.vercel.app">yukti-ias.vercel.app</a>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/Pradhan-07/indstate">🏠 indstate</a></b>
-      <br/>Property marketplace with live listings
-      <br/><sub>React · Supabase · Leaflet</sub>
     </td>
   </tr>
   <tr>
