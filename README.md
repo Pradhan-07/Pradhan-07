@@ -24,7 +24,7 @@ struct Karan {
 - 🏆 **Certified:** Hedera Certified Foundation (HCF) · Hedera Certified Developer Associate (HCDA) — Hashgraph Association, 2026
 - 💬 **Ask me about:** C++, data structures, React front-ends, MediaPipe/OpenCV experiments
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/karan-pradhan-510062396) · [Portfolio](https://pradhan.runs-on.dev/)
-- 🗓️ **Last updated:** 28 Dec 2026
+- 🗓️ **Last updated:** 29 Dec 2026
 
 ## 🛠️ Tech I use
 
@@ -84,11 +84,6 @@ struct Karan {
 <table>
   <tr>
     <td width="33%" valign="top">
-      <b><a href="https://github.com/Pradhan-07/magic_hand">✋ magic_hand</a></b>
-      <br/>Draw in mid-air with hand gestures
-      <br/><sub>MediaPipe</sub>
-    </td>
-    <td width="33%" valign="top">
       <b><a href="https://github.com/Pradhan-07/flowerglow">🌷 flowerglow</a></b>
       <br/>A glowing tulip you control by pinching
       <br/><sub>MediaPipe Hands · Canvas</sub>
@@ -97,6 +92,11 @@ struct Karan {
       <b><a href="https://github.com/Pradhan-07/meme_gesture">😂 meme_gesture</a></b>
       <br/>Live meme overlays from your face &amp; hands
       <br/><sub>OpenCV · MediaPipe</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b><a href="https://github.com/Pradhan-07/magic_hand">✋ magic_hand</a></b>
+      <br/>Draw in mid-air with hand gestures
+      <br/><sub>MediaPipe</sub>
     </td>
   </tr>
 </table>
