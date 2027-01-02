@@ -24,7 +24,7 @@ struct Karan {
 - 🏆 **Certified:** Hedera Certified Foundation (HCF) · Hedera Certified Developer Associate (HCDA) — Hashgraph Association, 2026
 - 💬 **Ask me about:** C++, data structures, React front-ends, MediaPipe/OpenCV experiments
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/karan-pradhan-510062396) · [Portfolio](https://pradhan.runs-on.dev/)
-- 🗓️ **Last updated:** 1 Jan 2027
+- 🗓️ **Last updated:** 2 Jan 2027
 
 ## 🛠️ Tech I use
 
@@ -111,7 +111,7 @@ struct Karan {
 - 🏅 **Jun 2026** — Earned the Hedera Certified Foundation (HCF) and Hedera Certified Developer Associate (HCDA) certifications from the Hashgraph Association.
 - 🧩 **Aug 2026** — Started my LeetCode journey (in C++, of course).
 - 🔥 **13 Sep – 3 Oct 2026** — A 21-day contribution streak with 58 contributions and no breaks. September 2026 alone added up to 84 contributions.
-- 🔗 **Dec 2026** — Deep-diving into Linked Lists in C++ and crossed 44 LeetCode solutions (25 Easy · 17 Medium · 2 Hard).
+- 🔗 **Jan 2027** — Deep-diving into Linked Lists in C++ and reached 45 LeetCode solutions (26 Easy · 17 Medium · 2 Hard).
 
 </details>
 
